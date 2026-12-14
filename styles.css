@@ -326,6 +326,24 @@ main { max-width: 1180px; margin: auto; }
 .quiz-lines { position: absolute; right: 42px; bottom: 24px; display: grid; gap: 6px; }
 .quiz-lines i { width: 48px; height: 5px; border-radius: 10px; background: rgba(53,216,255,.7); }
 .quiz-lines i:nth-child(2) { width: 36px; }.quiz-lines i:nth-child(3) { width: 24px; }
+.zombie-art { background: radial-gradient(circle at 70% 24%, #263c31, #131924 45%, #080912 78%); }
+.zombie-moon { position: absolute; width: 82px; height: 82px; right: 38px; top: 20px; border-radius: 50%; background: #c1d78e; box-shadow: 0 0 30px rgba(193,215,142,.35); }
+.zombie-figure { position: absolute; width: 32px; height: 82px; bottom: 20px; border-radius: 45% 45% 10% 10%; background: #263b31; filter: drop-shadow(0 0 8px rgba(117,178,94,.35)); }
+.zombie-figure::before { content: ""; position: absolute; width: 24px; height: 24px; left: 4px; top: -16px; border-radius: 50%; background: #718c62; }
+.zombie-one { left: 70px; }.zombie-two { left: 128px; transform: scale(.78); bottom: 14px; opacity: .8; }
+.zombie-soldier { position: absolute; width: 50px; height: 62px; right: 60px; bottom: 12px; border-radius: 12px 12px 5px 5px; background: linear-gradient(135deg, #3d4f68, #171d29); }
+.zombie-soldier::before { content: ""; position: absolute; width: 38px; height: 12px; left: 45px; top: 28px; background: #8da5aa; transform: rotate(-12deg); box-shadow: 4px 8px 12px rgba(53,216,255,.35); }
+.basket-art { background: linear-gradient(145deg, #261d33, #b94b38 180%); }
+.basket-court { position: absolute; width: 230px; height: 120px; left: 50%; bottom: -55px; transform: translateX(-50%) perspective(180px) rotateX(42deg); border: 2px solid rgba(255,205,148,.35); background: linear-gradient(90deg, transparent 49.5%, rgba(255,205,148,.3) 49.5% 50.5%, transparent 50.5%); border-radius: 50%; }
+.basket-hoop { position: absolute; width: 68px; height: 52px; right: 46px; top: 52px; border: 5px solid #ff9d62; border-top: 0; border-radius: 0 0 40px 40px; }
+.basket-hoop::before { content: ""; position: absolute; width: 74px; height: 8px; left: -8px; top: -8px; border: 3px solid #ffce9c; border-radius: 50%; }
+.basket-hoop i { position: absolute; width: 42px; height: 40px; left: 8px; top: 18px; border: 1px solid rgba(255,205,148,.7); clip-path: polygon(0 0,100% 0,82% 100%,18% 100%); }
+.basket-ball { position: absolute; width: 56px; height: 56px; left: 70px; bottom: 32px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffba70, #ca512f 65%, #762a24); box-shadow: 0 10px 20px rgba(0,0,0,.38); }
+.basket-ball::after { content: ""; position: absolute; inset: 8px 25px; border-left: 3px solid #5f241f; border-radius: 50%; transform: rotate(25deg); }
+.memory-art { background: radial-gradient(circle at 50% 50%, #252b59, #111328 60%, #090912); display: grid; place-items: center; }
+.memory-board { width: 180px; display: grid; grid-template-columns: repeat(3, 52px); gap: 10px; transform: rotate(-4deg); }
+.memory-board i { width: 52px; height: 52px; display: grid; place-items: center; border-radius: 8px; background: linear-gradient(145deg, #31345f, #17182e); border: 1px solid rgba(255,255,255,.1); color: #35d8ff; font-style: normal; font-size: 20px; box-shadow: 0 8px 16px rgba(0,0,0,.25); }
+.memory-board i:nth-child(2), .memory-board i:nth-child(5) { color: #ff4ecd; }.memory-board i:nth-child(3), .memory-board i:nth-child(4) { color: #8ce7bb; }
 .card-info { height: 74px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; }
 .card-info h3 { margin: 0 0 5px; font-size: 15px; }
 .card-info p { margin: 0; color: var(--muted); font-size: 11px; }
