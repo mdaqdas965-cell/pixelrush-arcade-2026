@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelRush Arcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="#" aria-label="PixelRush home">
+      <span class="brand-mark">P</span>
+      <span>PIXEL<span>RUSH</span></span>
+    </a>
+    <div class="nav-links">
+      <a class="active" href="#games">Games</a>
+      <a href="#leaderboard">Leaderboard</a>
+      <a href="#news">News</a>
+    </div>
+    <button class="profile-button" type="button" aria-label="Open profile">
+      <span class="status-dot"></span>
+      <span class="avatar">AR</span>
+    </button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> LIVE ARCADE</div>
+        <h1>PLAY. WIN.<br><em>REPEAT.</em></h1>
+        <p>Jump into instant games, beat your high score, and climb the global leaderboard.</p>
+        <button class="primary-button" id="playNow" type="button">Play Now <span>→</span></button>
+      </div>
+      <div class="hero-art" aria-label="Featured game artwork">
+        <div class="grid-floor"></div>
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="game-character">
+          <div class="visor"></div>
+          <div class="character-core"></div>
+        </div>
+        <div class="featured-chip">FEATURED</div>
+        <div class="score-chip"><small>TOP SCORE</small><strong>98,240</strong></div>
+      </div>
+    </section>
+
+    <section class="game-section" id="games">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow"><span></span> EXPLORE</div>
+          <h2>Popular Games</h2>
+        </div>
+        <div class="filters" aria-label="Game categories">
+          <button class="filter active" type="button" data-category="All">All</button>
+          <button class="filter" type="button" data-category="Action">Action</button>
+          <button class="filter" type="button" data-category="Puzzle">Puzzle</button>
+          <button class="filter" type="button" data-category="Arcade">Arcade</button>
+        </div>
+      </div>
+
+      <div class="game-grid">
+        <article class="game-card featured-card" data-category="Action" data-game="neon">
+          <div class="card-art neon-art">
+            <span class="card-tag">HOT</span>
+            <div class="neon-city"></div>
+            <div class="neon-rider"></div>
+          </div>
+          <div class="card-info">
+            <div><h3>Neon Rush</h3><p>Action · Racing</p></div>
+            <button class="play-icon" type="button" aria-label="Play Neon Rush">▶</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-category="Puzzle" data-game="blocks">
+          <div class="card-art blocks-art">
+            <div class="block-stack"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="card-info">
+            <div><h3>Block Master</h3><p>Puzzle · Strategy</p></div>
+            <button class="play-icon" type="button" aria-label="Play Block Master">▶</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-category="Arcade" data-game="space">
+          <div class="card-art space-art">
+            <div class="planet"></div>
+            <div class="spaceship"></div>
+            <div class="stars"></div>
+          </div>
+          <div class="card-info">
+            <div><h3>Space Drift</h3><p>Arcade · Survival</p></div>
+            <button class="play-icon" type="button" aria-label="Play Space Drift">▶</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-category="Action" data-game="ninja">
+          <div class="card-art ninja-art">
+            <span class="card-tag">NEW</span>
+            <div class="ninja-moon"></div>
+            <div class="ninja-figure"></div>
+            <div class="ninja-sword"></div>
+          </div>
+          <div class="card-info">
+            <div><h3>Shadow Ninja</h3><p>Action · Stealth</p></div>
+            <button class="play-icon" type="button" aria-label="Play Shadow Ninja">▶</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-category="Puzzle" data-game="gem">
+          <div class="card-art gem-art">
+            <div class="gem-board">
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+            </div>
+          </div>
+          <div class="card-info">
+            <div><h3>Gem Blitz</h3><p>Puzzle · Match</p></div>
+            <button class="play-icon" type="button" aria-label="Play Gem Blitz">▶</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-category="Arcade" data-game="speed">
+          <div class="card-art speed-art">
+            <div class="speed-road"></div>
+            <div class="speed-car"></div>
+            <div class="speed-glow"></div>
+          </div>
+          <div class="card-info">
+            <div><h3>Turbo Lane</h3><p>Arcade · Racing</p></div>
+            <button class="play-icon" type="button" aria-label="Play Turbo Lane">▶</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-category="Arcade" data-game="snake">
+          <div class="card-art snake-art">
+            <span class="card-tag">CLASSIC</span>
+            <div class="snake-grid"></div>
+            <div class="snake-body">
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <div class="snake-apple"></div>
+          </div>
+          <div class="card-info">
+            <div><h3>Neon Snake</h3><p>Arcade · Classic</p></div>
+            <button class="play-icon" type="button" aria-label="Play Neon Snake">▶</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-category="Puzzle" data-game="tic-tac-toe">
+          <div class="card-art tic-art">
+            <div class="tic-board">
+              <i>X</i><i></i><i>O</i>
+              <i></i><i>X</i><i></i>
+              <i>O</i><i></i><i>X</i>
+            </div>
+          </div>
+          <div class="card-info">
+            <div><h3>Tic Tac Duel</h3><p>Puzzle · Strategy</p></div>
+            <button class="play-icon" type="button" aria-label="Play Tic Tac Duel">▶</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-category="Puzzle" data-game="quiz">
+          <div class="card-art quiz-art">
+            <span class="card-tag">TRENDING</span>
+            <div class="quiz-badge">?</div>
+            <div class="quiz-lines"><i></i><i></i><i></i></div>
+          </div>
+          <div class="card-info">
+            <div><h3>Quiz Arena</h3><p>Puzzle · Trivia</p></div>
+            <button class="play-icon" type="button" aria-label="Play Quiz Arena">▶</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="leaderboard" id="leaderboard">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow"><span></span> THIS WEEK</div>
+          <h2>Top Players</h2>
+        </div>
+      </div>
+      <div class="leaderboard-list">
+        <div class="leader-row"><b>01</b><span class="rank-avatar violet">V</span><strong>VortexKing</strong><em>128,450</em></div>
+        <div class="leader-row"><b>02</b><span class="rank-avatar cyan">N</span><strong>NeonNinja</strong><em>119,820</em></div>
+        <div class="leader-row"><b>03</b><span class="rank-avatar pink">A</span><strong>ApexGhost</strong><em>112,360</em></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="game-modal" id="gameModal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="close-modal" id="closeModal" type="button" aria-label="Close game">×</button>
+      <h2 id="modalTitle">Neon Rush</h2>
+      <div class="game-canvas-wrap">
+        <canvas id="gameCanvas" width="640" height="360"></canvas>
+      </div>
+      <div class="game-controls">
+        <span id="gameStatus">Press Start to play</span>
+        <button class="primary-button" id="startGame" type="button">Start Game</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
